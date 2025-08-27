@@ -1,0 +1,1 @@
+# Core Django app for the Generative AI project 

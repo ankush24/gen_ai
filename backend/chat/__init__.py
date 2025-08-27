@@ -1,0 +1,1 @@
+# Chat app for OpenAI integration and conversation management 
